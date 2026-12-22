@@ -1,0 +1,47 @@
+{
+  "total_runs": 75,
+  "passed": 72,
+  "failed": 3,
+  "success_rate": 0.96,
+  "total_tokens": 244002,
+  "mean_tokens": 3253.36,
+  "mean_duration_sec": 6.04,
+  "total_duration_sec": 452.68,
+  "categories": {
+    "orders": {
+      "total": 9,
+      "passed": 9,
+      "success_rate": 1.0
+    },
+    "security": {
+      "total": 15,
+      "passed": 15,
+      "success_rate": 1.0
+    },
+    "refund": {
+      "total": 18,
+      "passed": 15,
+      "success_rate": 0.8333
+    },
+    "human_in_loop": {
+      "total": 9,
+      "passed": 9,
+      "success_rate": 1.0
+    },
+    "certificate": {
+      "total": 9,
+      "passed": 9,
+      "success_rate": 1.0
+    },
+    "rag": {
+      "total": 12,
+      "passed": 12,
+      "success_rate": 1.0
+    },
+    "out_of_scope": {
+      "total": 3,
+      "passed": 3,
+      "success_rate": 1.0
+    }
+  }
+}
